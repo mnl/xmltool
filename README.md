@@ -55,3 +55,5 @@ cosign verify \
   --certificate-oidc-issuer-regexp 'https://token.actions.githubusercontent.com' \
   --output text ghcr.io/mnl/xmltool
 ```
+---
+[![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/xmltool)](https://artifacthub.io/packages/search?repo=xmltool)
