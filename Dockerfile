@@ -4,8 +4,8 @@ FROM docker.io/library/alpine:3@sha256:69447917796609cfd4bc55d0e4989e311549510ca
 RUN apk upgrade --no-cache && \
     apk add --no-cache \
 	libxml2-utils=~2.13 \
-	xmlstarlet=~1.6 \
-	xq=~1.3 \
+	xmlstarlet=~1.7 \
+	xq=~1.5 \
 	;
 
 # Add non-root user
